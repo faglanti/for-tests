@@ -31,7 +31,7 @@
     </area>
     <building-name>ЖК Тестовый</building-name>
     <building-state>unfinished</building-state>
-    <image>https://example.com/images/test-001.jpg</image>
+    <image>https://status-media.com/wp-content/uploads/2022/06/f1.jpg</image>
     <description>Тестовое объявление №1 для проверки фида Яндекс Недвижимость.</description>
   </offer>
 
@@ -64,7 +64,7 @@
     </area>
     <building-name>ЖК Северный</building-name>
     <building-state>built</building-state>
-    <image>https://example.com/images/test-002.jpg</image>
+    <image>https://status-media.com/wp-content/uploads/2022/06/f1.jpg</image>
     <description>Тестовое объявление №2 для проверки фида Яндекс Недвижимость.</description>
   </offer>
 
@@ -97,7 +97,7 @@
     </area>
     <building-name>ЖК Волга</building-name>
     <building-state>unfinished</building-state>
-    <image>https://example.com/images/test-003.jpg</image>
+    <image>https://remont-f.ru/upload/resize_cache/iblock/f3e/1280_768_1/designerskij_remont_kvartir_v_evropeiskom_stile.jpg</image>
     <description>Тестовое объявление №3 для проверки фида Яндекс Недвижимость.</description>
   </offer>
 
