@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
+  <generation-date>2026-11-27T12:00:00+03:00</generation-date>
+
+  <!-- Объект 1 -->
+  <offer internal-id="TEST-001">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://example.com/objects/TEST-001</url>
+    <creation-date>2026-11-20T10:00:00+03:00</creation-date>
+    <location>
+      <locality-name>Москва</locality-name>
+      <address>ул. Тестовая, д. 1</address>
+      <latitude>55.755800</latitude>
+      <longitude>37.617300</longitude>
+    </location>
+    <price>
+      <value>12500000</value>
+      <currency>RUR</currency>
+    </price>
+    <sales-agent>
+      <organization>ООО «Тест-Недвижимость»</organization>
+    </sales-agent>
+    <rooms>2</rooms>
+    <floor>7</floor>
+    <floors-total>17</floors-total>
+    <area>
+      <value>58.5</value>
+      <unit>кв. м</unit>
+    </area>
+    <building-name>ЖК Тестовый</building-name>
+    <building-state>unfinished</building-state>
+    <image>https://example.com/images/test-001.jpg</image>
+    <description>Тестовое объявление №1 для проверки фида Яндекс Недвижимость.</description>
+  </offer>
+
+  <!-- Объект 2 -->
+  <offer internal-id="TEST-002">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://example.com/objects/TEST-002</url>
+    <creation-date>2026-11-20T10:05:00+03:00</creation-date>
+    <location>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>Невский пр., д. 2</address>
+      <latitude>59.934300</latitude>
+      <longitude>30.335100</longitude>
+    </location>
+    <price>
+      <value>9800000</value>
+      <currency>RUR</currency>
+    </price>
+    <sales-agent>
+      <organization>ООО «Тест-Недвижимость»</organization>
+    </sales-agent>
+    <rooms>1</rooms>
+    <floor>3</floor>
+    <floors-total>9</floors-total>
+    <area>
+      <value>36.2</value>
+      <unit>кв. м</unit>
+    </area>
+    <building-name>ЖК Северный</building-name>
+    <building-state>built</building-state>
+    <image>https://example.com/images/test-002.jpg</image>
+    <description>Тестовое объявление №2 для проверки фида Яндекс Недвижимость.</description>
+  </offer>
+
+  <!-- Объект 3 -->
+  <offer internal-id="TEST-003">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://example.com/objects/TEST-003</url>
+    <creation-date>2026-11-20T10:10:00+03:00</creation-date>
+    <location>
+      <locality-name>Казань</locality-name>
+      <address>ул. Баумана, д. 3</address>
+      <latitude>55.796300</latitude>
+      <longitude>49.108800</longitude>
+    </location>
+    <price>
+      <value>7200000</value>
+      <currency>RUR</currency>
+    </price>
+    <sales-agent>
+      <organization>ООО «Тест-Недвижимость»</organization>
+    </sales-agent>
+    <rooms>3</rooms>
+    <floor>5</floor>
+    <floors-total>12</floors-total>
+    <area>
+      <value>72.0</value>
+      <unit>кв. м</unit>
+    </area>
+    <building-name>ЖК Волга</building-name>
+    <building-state>unfinished</building-state>
+    <image>https://example.com/images/test-003.jpg</image>
+    <description>Тестовое объявление №3 для проверки фида Яндекс Недвижимость.</description>
+  </offer>
+
+  <!-- 1. Квартира-студия (вторичка) -->
+  <offer internal-id="SEC-STUDIO-001">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://example.com/objects/SEC-STUDIO-001</url>
+    <creation-date>2026-11-25T09:00:00+03:00</creation-date>
+    <location>
+      <locality-name>Москва</locality-name>
+      <address>ул. Студийная, д. 10</address>
+      <latitude>55.730000</latitude>
+      <longitude>37.580000</longitude>
+    </location>
+    <price><value>6800000</value><currency>RUR</currency></price>
+    <sales-agent><organization>ООО «Тест-Недвижимость»</organization></sales-agent>
+    <!-- rooms не указывается для студий -->
+    <floor>4</floor>
+    <floors-total>12</floors-total>
+    <area><value>24.5</value><unit>кв. м</unit></area>
+    <description>Светлая студия на вторичном рынке, свободная планировка.</description>
+  </offer>
+
+  <!-- 2. 2-комнатная квартира (вторичка) -->
+  <offer internal-id="SEC-FLAT-2K-001">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://example.com/objects/SEC-FLAT-2K-001</url>
+    <creation-date>2026-11-25T09:10:00+03:00</creation-date>
+    <location>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>Лиговский пр., д. 55</address>
+      <latitude>59.920000</latitude>
+      <longitude>30.360000</longitude>
+    </location>
+    <price><value>11200000</value><currency>RUR</currency></price>
+    <sales-agent><organization>ООО «Тест-Недвижимость»</organization></sales-agent>
+    <rooms>2</rooms>
+    <floor>6</floor>
+    <floors-total>9</floors-total>
+    <area><value>54.0</value><unit>кв. м</unit></area>
+    <description>Двухкомнатная квартира в кирпичном доме, вторичное жильё.</description>
+  </offer>
+
+  <!-- 3. Дом (без выделенного участка в категории) -->
+  <offer internal-id="SEC-HOUSE-001">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>дом</category>
+    <url>https://example.com/objects/SEC-HOUSE-001</url>
+    <creation-date>2026-11-25T09:20:00+03:00</creation-date>
+    <location>
+      <locality-name>Московская область</locality-name>
+      <address>д. Тестовая, ул. Лесная, д. 7</address>
+      <latitude>55.891234</latitude>
+      <longitude>37.345678</longitude>
+    </location>
+    <price><value>14800000</value><currency>RUR</currency></price>
+    <sales-agent><organization>ООО «Тест-Недвижимость»</organization></sales-agent>
+    <area><value>120.0</value><unit>кв. м</unit></area>
+    <description>Жилой дом на вторичном рынке, без отдельного указания участка в категории.</description>
+  </offer>
+
+  <!-- 4. Дача -->
+  <offer internal-id="SEC-DACHA-001">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>дача</category>
+    <url>https://example.com/objects/SEC-DACHA-001</url>
+    <creation-date>2026-11-25T09:30:00+03:00</creation-date>
+    <location>
+      <locality-name>Тверская область</locality-name>
+      <address>СНТ «Тестовое», уч. 12</address>
+      <latitude>56.858700</latitude>
+      <longitude>35.900600</longitude>
+    </location>
+    <price><value>3200000</value><currency>RUR</currency></price>
+    <sales-agent><organization>ООО «Тест-Недвижимость»</organization></sales-agent>
+    <area><value>48.0</value><unit>кв. м</unit></area>
+    <description>Дачный дом с возможностью круглогодичного проживания.</description>
+  </offer>
+
+  <!-- 5. Таунхаус -->
+  <offer internal-id="SEC-TOWNHOUSE-001">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>таунхаус</category>
+    <url>https://example.com/objects/SEC-TOWNHOUSE-001</url>
+    <creation-date>2026-11-25T09:40:00+03:00</creation-date>
+    <location>
+      <locality-name>Москва</locality-name>
+      <address>пос. Тестовый, ул. Центральная, д. 3</address>
+      <latitude>55.840000</latitude>
+      <longitude>37.480000</longitude>
+    </location>
+    <price><value>19500000</value><currency>RUR</currency></price>
+    <sales-agent><organization>ООО «Тест-Недвижимость»</organization></sales-agent>
+    <area><value>145.0</value><unit>кв. м</unit></area>
+    <description>Таунхаус на вторичном рынке, два уровня, гараж встроенный.</description>
+  </offer>
+
+  <!-- 6. Земельный участок -->
+  <offer internal-id="SEC-LOT-001">
+    <type>продажа</type>
+    <!-- property-type для участка не указывается -->
+    <category>участок</category>
+    <url>https://example.com/objects/SEC-LOT-001</url>
+    <creation-date>2026-11-25T09:50:00+03:00</creation-date>
+    <location>
+      <locality-name>Московская область</locality-name>
+      <address>д. Тестовая, уч. 45</address>
+      <latitude>55.893456</latitude>
+      <longitude>37.349876</longitude>
+    </location>
+    <price><value>2100000</value><currency>RUR</currency></price>
+    <sales-agent><organization>ООО «Тест-Недвижимость»</organization></sales-agent>
+    <lot-area>
+      <value>10.0</value>
+      <unit>сотка</unit>
+    </lot-area>
+    <description>Земельный участок ИЖС, ровный, коммуникации по границе.</description>
+  </offer>
+
+  <!-- 7. Гараж (категория «гараж», garage-type = «гараж») -->
+  <offer internal-id="SEC-GARAGE-001">
+    <type>продажа</type>
+    <!-- property-type для гаража не указывается -->
+    <category>гараж</category>
+    <garage-type>гараж</garage-type>
+    <url>https://example.com/objects/SEC-GARAGE-001</url>
+    <creation-date>2026-11-25T10:00:00+03:00</creation-date>
+    <location>
+      <locality-name>Москва</locality-name>
+      <address>ул. Гаражная, д. 1, ГСК «Тест»</address>
+      <latitude>55.712345</latitude>
+      <longitude>37.598765</longitude>
+    </location>
+    <price><value>850000</value><currency>RUR</currency></price>
+    <sales-agent><organization>ООО «Тест-Недвижимость»</organization></sales-agent>
+    <area><value>18.0</value><unit>кв. м</unit></area>
+    <description>Капитальный гараж в ГСК, вторичная продажа.</description>
+  </offer>
+
+  <!-- 8. Машиноместо (категория «гараж», garage-type = «машиноместо») -->
+  <offer internal-id="SEC-PARKING-001">
+    <type>продажа</type>
+    <!-- property-type для машиноместа не указывается -->
+    <category>гараж</category>
+    <garage-type>машиноместо</garage-type>
+    <url>https://example.com/objects/SEC-PARKING-001</url>
+    <creation-date>2026-11-25T10:10:00+03:00</creation-date>
+    <location>
+      <locality-name>Москва</locality-name>
+      <address>ул. Парковочная, д. 5, подземный паркинг</address>
+      <latitude>55.712345</latitude>
+      <longitude>37.598765</longitude>
+    </location>
+    <price><value>1650000</value><currency>RUR</currency></price>
+    <sales-agent><organization>ООО «Тест-Недвижимость»</organization></sales-agent>
+    <area><value>14.0</value><unit>кв. м</unit></area>
+    <description>Машиноместо в подземном паркинге жилого комплекса.</description>
+  </offer>
+
+  <!-- 9. Бокс для машины (категория «гараж», garage-type = «бокс») -->
+  <offer internal-id="SEC-BOX-001">
+    <type>продажа</type>
+    <!-- property-type для бокса не указывается -->
+    <category>гараж</category>
+    <garage-type>бокс</garage-type>
+    <url>https://example.com/objects/SEC-BOX-001</url>
+    <creation-date>2026-11-25T10:20:00+03:00</creation-date>
+    <location>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>ул. Боксовая, д. 8, гаражный комплекс</address>
+      <latitude>59.950000</latitude>
+      <longitude>30.400000</longitude>
+    </location>
+    <price><value>720000</value><currency>RUR</currency></price>
+    <sales-agent><organization>ООО «Тест-Недвижимость»</organization></sales-agent>
+    <area><value>20.0</value><unit>кв. м</unit></area>
+    <description>Отдельный бокс для автомобиля, металлические ворота.</description>
+  </offer>
+
+  <!-- 10. Дом с землёй (отдельная категория «дом с участком») -->
+  <offer internal-id="SEC-HOUSELOT-001">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>дом с участком</category>
+    <url>https://example.com/objects/SEC-HOUSELOT-001</url>
+    <creation-date>2026-11-25T10:30:00+03:00</creation-date>
+    <location>
+      <locality-name>Московская область</locality-name>
+      <address>д. Тестовая, ул. Полевая, д. 11</address>
+      <latitude>55.893456</latitude>
+      <longitude>37.349876</longitude>
+    </location>
+    <price><value>22400000</value><currency>RUR</currency></price>
+    <sales-agent><organization>ООО «Тест-Недвижимость»</organization></sales-agent>
+    <area><value>180.0</value><unit>кв. м</unit></area>
+    <lot-area>
+      <value>8.0</value>
+      <unit>сотка</unit>
+    </lot-area>
+    <description>Дом с земельным участком, вторичное жильё, все коммуникации.</description>
+  </offer>
+
+  <!-- Квартира с координатами и подробным описанием -->
+  <offer internal-id="FLAT-COORD-001">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <url>https://example.com/objects/FLAT-COORD-001</url>
+    <creation-date>2026-11-26T10:00:00+03:00</creation-date>
+    <location>
+      <locality-name>Москва</locality-name>
+      <address>ул. Профсоюзная, д. 15</address>
+      <latitude>55.669845</latitude>
+      <longitude>37.562874</longitude>
+    </location>
+    <price><value>13800000</value><currency>RUR</currency></price>
+    <sales-agent><organization>ООО «Тест-Недвижимость»</organization></sales-agent>
+    <rooms>2</rooms>
+    <floor>8</floor>
+    <floors-total>16</floors-total>
+    <area><value>56.3</value><unit>кв. м</unit></area>
+    <description>Двухкомнатная квартира на вторичном рынке в кирпичном доме. Комнаты изолированные, санузел раздельный, большая кухня 10 м². Окна выходят на тихий двор, рядом школа и парк. Квартира свободна, возможен быстрый выход на сделку.</description>
+  </offer>
+
+</realty-feed>
